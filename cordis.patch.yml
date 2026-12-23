@@ -1,0 +1,6 @@
+# Bundle layer for dsh-media-player.
+# The Host row is inert; the Client half registers a document-preview renderer
+# for video/audio so media files opened in the right Sidebar play in place.
+- insert:
+    - id: media-player
+      name: dsh-media-player

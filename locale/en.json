@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Media player in the right panel",
+    "description": "Video and audio files opened in the right Sidebar play in place: native playback controls, file name, duration and size."
+  }
+}
